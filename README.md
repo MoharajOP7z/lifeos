@@ -9,8 +9,7 @@
 ---
 
 ## 🖥️ Live Demo
-
-> Coming soon — deploying to Streamlit Cloud
+👉 **[https://life0s.streamlit.app/](https://life0s.streamlit.app/)**
 
 ---
 
